@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Резюме — Прасков Владислав Романович</title>
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #e6e9ef;
+    line-height: 1.55;
+    background: linear-gradient(160deg, #1c2028 0%, #232833 55%, #1a1e26 100%);
+    background-attachment: fixed;
+    padding: 40px 16px;
+  }
+
+  .card {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 40px 46px;
+    background: #262b36;
+    border: 1px solid #3a4150;
+    border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.35);
+  }
+
+  .header h1 {
+    font-size: 27px;
+    margin: 0 0 4px;
+    color: #f2f4f8;
+    letter-spacing: .3px;
+  }
+
+  .subtitle {
+    font-size: 15.5px;
+    color: #8fb3e0;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  .contacts {
+    font-size: 14px;
+    color: #b3bccb;
+  }
+
+  h2 {
+    font-size: 14.5px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #9fc0e8;
+    border-left: 3px solid #5b8cc9;
+    padding-left: 10px;
+    margin-top: 30px;
+  }
+
+  ul { margin: 8px 0 0; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+
+  .job-title { font-weight: 700; color: #f2f4f8; }
+  .period { color: #9099a8; font-size: 14px; }
+  .note { color: #a7b0bf; font-size: 13.5px; }
+
+  .skills {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 24px;
+    color: #d6dbe4;
+  }
+  .skills span::before { content: "• "; color: #5b8cc9; }
+
+  @media (max-width: 680px) {
+    .card { padding: 26px 20px; }
+    .skills { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="card">
+
+  <div class="header">
+    <h1>Прасков Владислав Романович</h1>
+    <div class="subtitle">Системный администратор / специалист технической поддержки</div>
+    <div class="contacts">
+      📞 +7 (916) 757-52-74 &nbsp;·&nbsp; ✉️ gromozykyn@gmail.com &nbsp;·&nbsp; Telegram: @vlada_marmeladova<br>
+      Москва &nbsp;·&nbsp; 20 лет (15.04.2006) &nbsp;·&nbsp; Формат: офис / удалённо / гибрид &nbsp;·&nbsp; ЗП: 80 000 – 150 000 ₽
+    </div>
+  </div>
+
+  <h2>Коротко обо мне</h2>
+  <p>Коммуникабельный и командный IT-специалист с практическим опытом обслуживания оргтехники и настройки сетевой инфраструктуры. Работал с пользователями разного уровня, умею объяснять технические задачи простым языком. В команде отвечаю за надёжность и порядок: от настройки оборудования до ведения документации по заявкам. Быстро осваиваю новые технологии, ориентирован на стабильный результат и развитие в системном администрировании.</p>
+
+  <h2>Опыт / практика</h2>
+  <p class="job-title">ГКБ им. Н.И. Бурденко — практика, IT-отдел</p>
+  <p class="period">2024 – 2026</p>
+  <ul>
+    <li>Обслуживание парка оргтехники подразделения: диагностика, замена расходных материалов, подключение периферии.</li>
+    <li>Настройка DHCP, DNS, Active Directory: создание и ведение учётных записей, групп, базовых политик.</li>
+    <li>Обработка обращений пользователей: консультации, решение базовых инцидентов, эскалация сложных задач.</li>
+    <li>Работа с сетевыми протоколами: TCP/IP, HTTP/HTTPS, DNS, DHCP, FTP, SSH, SMTP.</li>
+    <li>Кабель-менеджмент: прокладка и организация кабельных линий.</li>
+    <li>Настройка сетей на оборудовании Cisco: коммутаторы и роутеры, сегментация (VLAN), адресация, маршрутизация, NAT.</li>
+    <li>Настройка логирования (syslog) и мониторинга сетевых устройств и серверов.</li>
+  </ul>
+
+  <h2>Проекты / учебные работы</h2>
+  <ul>
+    <li>Построение учебных сетей на оборудовании Cisco: коммутаторы, роутеры, серверы; настройка VLAN, маршрутизации, NAT.</li>
+    <li>Настройка логирования syslog и базового мониторинга сетевых устройств и серверов.</li>
+    <li>Работа с Windows Server 2012/2016 в виртуальной среде: развёртывание, базовая настройка ролей, DHCP, DNS, Active Directory.</li>
+    <li>Развёртывание виртуальных машин (VirtualBox, VMware, Proxmox) с настройкой сети и установкой ОС.</li>
+    <li>Настройка DHCP/DNS и Active Directory в учебной среде: создание учётных записей, групп, политик.</li>
+    <li>Сборка и диагностика ПК, установка и настройка операционных систем.</li>
+  </ul>
+
+  <h2>Ключевые навыки</h2>
+  <div class="skills">
+    <span>Оргтехника: диагностика и обслуживание</span>
+    <span>TCP/IP, HTTP/HTTPS, DNS, DHCP, FTP, SSH, SMTP</span>
+    <span>Active Directory: учётные записи, группы</span>
+    <span>DHCP / DNS: настройка и сопровождение</span>
+    <span>Windows: установка, настройка, администрирование</span>
+    <span>Windows Server 2012/2016 (виртуальная среда)</span>
+    <span>Linux (базово): Ubuntu Server, Debian</span>
+    <span>Виртуализация: VirtualBox, VMware, Proxmox</span>
+    <span>Удалённое администрирование: RDP, AnyDesk</span>
+    <span>Cisco: коммутаторы и роутеры, VLAN, маршрутизация, NAT</span>
+    <span>Логирование: syslog, базовый мониторинг</span>
+    <span>Кабель-менеджмент и организация сети</span>
+    <span>Английский — чтение тех. документации</span>
+  </div>
+
+  <h2>Образование</h2>
+  <p><strong>Московский приборостроительный техникум ФГБОУ ВО «РЭУ им. Г.В. Плеханова»</strong><br>
+  <span class="period">2022 – 2026</span></p>
+
+  <h2>Курсы и самообразование</h2>
+  <ul>
+    <li>Профильные курсы в рамках обучения в колледже по сетевым технологиям и системному администрированию.</li>
+    <li>Самостоятельное изучение Linux (Ubuntu Server, Debian), виртуализации и сетевых технологий.</li>
+    <li>Практика с Windows Server 2012/2016 в виртуальной среде: базовые роли, DHCP, DNS, Active Directory.</li>
+    <li>Практика построения сетей на Cisco-оборудовании: коммутаторы, роутеры, серверы, VLAN, маршрутизация, NAT, syslog.</li>
+  </ul>
+
+  <h2>Сильные стороны</h2>
+  <ul>
+    <li>Коммуникабельность: работа с пользователями разного уровня, умение объяснять простым языком.</li>
+    <li>Командная работа: взаимодействие с коллегами по заявкам и задачам.</li>
+    <li>Ответственность и внимание к деталям.</li>
+    <li>Быстрое освоение новых инструментов и технологий.</li>
+    <li>Ориентация на качественный результат.</li>
+  </ul>
+
+  <h2>Дополнительно</h2>
+  <p class="note">Готов к обучению и профессиональному развитию, рассматриваю курсы по сетям и системному администрированию. Интересуюсь инфраструктурой, виртуализацией и сетевыми технологиями.</p>
+
+</div>
+</body>
+</html>
